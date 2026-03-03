@@ -1,0 +1,19 @@
+﻿  Triad.cpp
+C:\Users\Admin\source\repos\oop_1.5\oop_1.5\Triad.cpp(50,13): error C2084: function 'void Triad::setFirst(int)' already has a body
+  (compiling source file '/oop_1.5/Triad.cpp')
+      C:\Users\Admin\source\repos\oop_1.5\oop_1.5\Triad.h(17,10):
+      see previous definition of 'Triad::setFirst'
+  
+C:\Users\Admin\source\repos\oop_1.5\oop_1.5\Triad.cpp(51,13): error C2084: function 'void Triad::setSecond(int)' already has a body
+  (compiling source file '/oop_1.5/Triad.cpp')
+      C:\Users\Admin\source\repos\oop_1.5\oop_1.5\Triad.h(18,10):
+      see previous definition of 'Triad::setSecond'
+  
+C:\Users\Admin\source\repos\oop_1.5\oop_1.5\Triad.cpp(52,13): error C2084: function 'void Triad::setThird(int)' already has a body
+  (compiling source file '/oop_1.5/Triad.cpp')
+      C:\Users\Admin\source\repos\oop_1.5\oop_1.5\Triad.h(19,10):
+      see previous definition of 'Triad::setThird'
+  
+  UnitTest1.cpp
+C:\Users\Admin\source\repos\oop_1.5\UnitTest1\UnitTest1.cpp(53,1): error C1010: unexpected end of file while looking for precompiled header. Did you forget to add '#include "pch.h"' to your source?
+  Generating Code...
